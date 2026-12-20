@@ -14,7 +14,7 @@ Dependencies:
 
 Clone the project:
 
-    git clone https://github.com/intothebeans/sc-modeledmodules
+    git clone https://github.com/dev-in-f/sc-modeledmodules
     cd sc-modeledmodules
     mkdir build
     cd build
