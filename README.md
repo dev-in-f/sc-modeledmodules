@@ -1,14 +1,15 @@
 # Modeled Modules
 
-A selection of analog synthesizer modules modeled as SuperCollider UGens. 
+A selection of analog synthesizer modules modeled as SuperCollider UGens.
 
 ### Installing
 
-Download the latest release for your platform, and extract the folder into your SuperCollider extensions directory. 
+Download the latest release for your platform, and extract the folder into your SuperCollider extensions directory.
 
 ### Building
 
-Dependencies: 
+Dependencies:
+
 - CMake >= 3.5
 - SuperCollider source code
 
@@ -37,3 +38,7 @@ Use the command in `regenerate` to update CMakeLists.txt when you add or remove 
 project. You don't need to run it if you only change the contents of existing files. You may need to
 edit the command if you add, remove, or rename plugins, to match the new plugin paths. Run the
 script with `--help` to see all available options.
+
+## Credits
+
+- [IIR filters by berndporr](https://github.com/berndporr/iir1)
